@@ -2,6 +2,8 @@
 
 This function is just a convenience Wrapper for [[MaskAngular]] that makes it easier to build tiled circular elements like Radial Menus. 
 
+![](../raw/master/Documentation/Nodes/MaskAngularTiled.png)
+
 ## Inputs
 - Pieces: How many even pieces the circle should have. The "start" is at the left at 9 o'clock. So you might want to rotate the whole thing if you want the symmetry pointing upwards at uneven number of pieces.
 - Selected: The one piece that should be unmasked (white). Starts at 0 and also at 9 o'clock to the left. There is no validation if the "selected" piece is actually higher then the pieces input. It's also not possible to select more then one piece.
