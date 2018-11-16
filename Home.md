@@ -1,9 +1,9 @@
 # AnTi Material Functions Home
 
-Here are a bunch of my Unreal Engine Material Function that I made while experimenting with Materials, Post-Process-Materials and UI Materials.
+Here are a bunch of my Unreal Engine Material Function that I made while experimenting with Materials, Post-Process-Materials and UI Materials. Some are more useful in PostProcess, some are made for 2D UI widgets.
 
 ## How to install
-The easiest way to "import" a .uasset material function into you project: Copy it in the explorer into your Project's /Content/yourFolderName folder.
+The easiest way to "import" a .uasset material function into you project: Copy the folder AnTi_MaterialFunctions into your Project's /Content folder. You can move/rename the functions in Unreal, after Unreal scanned the new assets.
 
 ## Reference
 - [[BendExponential1D]]
