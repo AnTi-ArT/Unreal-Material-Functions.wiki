@@ -1,4 +1,4 @@
-# Remap 0 to 1
+# Remap 0-1
 This "wraps" a value over 1.0 back into the 0.0 to 1.0 range. I need this a lot and couldn't find an Engine function to do this (well, fmod 1 maybe...). For example 5.3 will not be clamped to 1, but will result in 0.3.
 
 ![](../raw/master/Documentation/Nodes/UVRemap_0-1.png)
