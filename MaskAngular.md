@@ -12,3 +12,9 @@ The MaskAngular function produces a "pizza" slice cutout in Black and white that
 - [[CutAtThreshold-V1]]
 - [[UVRemap_0-1]]
 - If you instead need to input the number of slices and which of those is "selected" look at [[MaskAngularTiled]]
+
+## Examples
+It should work well to mask a loading bar/circle. But it might also work to generate an arrow in any 2D direction.
+
+## Possible Improvements
+It is probably more lean to replace the generated [[GradientConical]]-node with a simple image texture of a conical b/w gradient.
